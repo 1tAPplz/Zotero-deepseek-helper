@@ -11,3 +11,8 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
+
+# Versioned preview linked from the README
+!downloads/zotero-deepseek-helper-1.3.xpi
+__pycache__/
+*.pyc

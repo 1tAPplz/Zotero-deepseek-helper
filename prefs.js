@@ -17,3 +17,4 @@ pref("extensions.zotero.deepseekHelper.fileTools", false);
 pref("extensions.zotero.deepseekHelper.allowWrite", false);
 pref("extensions.zotero.deepseekHelper.permissionMode", "");
 pref("extensions.zotero.deepseekHelper.webTools", true);
+pref("extensions.zotero.deepseekHelper.readingTemplates", "[]");
